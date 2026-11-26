@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T21:55:16.377Z",
+  "generated_at": "2026-11-26T22:29:00.263Z",
   "items": {
     "problem:134": {
       "kind": "problem",
@@ -481,6 +481,19 @@
       "last_pushed_at": "2026-11-26T21:55:15.730Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:1347": {
+      "kind": "problem",
+      "id": "1347",
+      "title": "Rotary Position Embeddings (RoPE)",
+      "difficulty": "hard",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1347",
+      "path": "problems/1347-rotary-position-embeddings-rope",
+      "first_solved_at": "2026-11-26T22:28:59.579Z",
+      "last_pushed_at": "2026-11-26T22:28:59.579Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
